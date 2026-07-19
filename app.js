@@ -1,0 +1,1 @@
+import {start} from "./engine/scene.js";start();

@@ -1,0 +1,2 @@
+import * as THREE from 'three';
+export function start(){const cv=document.getElementById('canvas');const r=new THREE.WebGLRenderer({canvas:cv,antialias:true});r.setSize(innerWidth,innerHeight);const s=new THREE.Scene();const c=new THREE.PerspectiveCamera(60,innerWidth/innerHeight,.1,100);c.position.z=2;const m=new THREE.Mesh(new THREE.BoxGeometry(),new THREE.MeshNormalMaterial());s.add(m);function a(){requestAnimationFrame(a);m.rotation.x+=0.01;m.rotation.y+=0.02;r.render(s,c)}a();}
